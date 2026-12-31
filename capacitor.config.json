@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.soaponce",
+  "appName": "SoapOnce",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
